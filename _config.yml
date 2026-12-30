@@ -7,10 +7,10 @@
 
 # Site Settings
 locale                   : "en-US"
-title                    : "Carol's Page"
+title                    : "Qianru Huang"
 title_separator          : "-"
 name                     : &name "Your Name"
-description              : &description "personal description"
+description              : &description "Qianru (Carol) Huang — researcher, operator and founder in communication, AI and cross-border commerce."
 url                      : https://qianruhuang.github.io # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "academicpages/academicpages.github.io"
@@ -82,14 +82,14 @@ analytics:
 author:
   name             : "Qianru Huang"
   avatar           : "profile.png"
-  bio              : "Personal Page"
-  location         : "Hangzhou"
+  bio              : "Researcher, operator and founder. Communication, AI and cross-border commerce."
+  location         : "Yiwu · Hangzhou · Phoenix"
   employer         :
   pubmed           : #"https://www.ncbi.nlm.nih.gov/pubmed/?term=john+snow"
   googlescholar    : #"http://yourfullgooglescholarurl.com"
-  email            : "Carolqianruhuang@zju.edu.cn"
+  email            : "sinyu1998@gmail.com"
   researchgate     :  # example: "https://www.researchgate.net/profile/yourprofile"
-  uri              :
+  uri              : "https://www.qianruhuang.com"
   bitbucket        :
   codepen          :
   dribbble         :
